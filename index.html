@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SULTAN GAMING</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#101018;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#191923;padding:22px;
+ text-align:center;border-bottom:2px solid #ff9d00;
+}
+header h1{color:#ffad18;margin:0;font-size:32px}
+header p{color:#ccc}
+nav{text-align:center;padding:15px}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{text-align:center;padding:55px 15px;
+ background:linear-gradient(135deg,#29202a,#111119)}
+.hero h2{font-size:34px;color:#ffad18}
+.btn{
+ display:inline-block;background:#ff9d00;color:#111;
+ padding:13px 25px;border-radius:8px;
+ text-decoration:none;font-weight:bold;
+}
+section{padding:25px 18px;max-width:800px;margin:auto}
+h2{color:#ffad18}
+.card{
+ background:#20202c;padding:20px;margin:15px 0;
+ border-radius:12px;border:1px solid #393947;
+}
+input,select{
+ width:100%;padding:13px;margin:9px 0;
+ border-radius:7px;border:1px solid #555;
+ background:#15151e;color:white;
+}
+button{
+ width:100%;padding:14px;background:#ff9d00;
+ border:0;border-radius:8px;font-weight:bold;
+ font-size:16px;cursor:pointer;
+}
+.note{color:#ccc;line-height:1.6}
+footer{text-align:center;background:#191923;padding:20px;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<h1>👑 SULTAN GAMING</h1>
+<p>FREE FIRE TOURNAMENT</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#tournament">Tournament</a>
+<a href="#register">Register</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>WELCOME TO SULTAN GAMING</h2>
+<p>Join the battle. Show your skills. Become a champion!</p>
+<a class="btn" href="#register">JOIN TOURNAMENT</a>
+</div>
+
+<section id="tournament">
+<h2>🔥 Upcoming Tournament</h2>
+<div class="card">
+<h3>Free Fire Squad Match</h3>
+<p>Mode: Squad</p>
+<p>Map: Bermuda</p>
+<p>Entry Fee: To be announced</p>
+<p>Prize Pool: To be announced</p>
+<p>Status: Registration Open</p>
+</div>
+</section>
+
+<section id="register">
+<h2>📝 Player Registration</h2>
+<div class="card">
+<form onsubmit="event.preventDefault();alert('Demo form only. Registration has not been submitted.');">
+<label>Player Name</label>
+<input type="text" placeholder="Enter player name" required>
+
+<label>Free Fire UID</label>
+<input type="text" placeholder="Enter game UID" required>
+
+<label>Team Name</label>
+<input type="text" placeholder="Enter team name" required>
+
+<label>Match Type</label>
+<select required>
+<option value="">Select match type</option>
+<option>Solo</option>
+<option>Duo</option>
+<option>Squad</option>
+</select>
+
+<button type="submit">REGISTER NOW</button>
+</form>
+</div>
+</section>
+
+<section id="payment">
+<h2>💳 Entry Fee Information</h2>
+<div class="card">
+<p>Entry fee: To be announced</p>
+<p class="note">
+Payment details will be provided by the tournament organizer.
+Any entry fee and payment arrangements must be handled
+with an adult organizer and a trusted, approved payment provider.
+</p>
+<p class="note">Payment status: Not available in this demo.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 SULTAN GAMING</p>
+<p>Free Fire Tournament Website</p>
+</footer>
+
+</body>
+</html>
